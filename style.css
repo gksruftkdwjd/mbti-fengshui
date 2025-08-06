@@ -1,0 +1,63 @@
+body {
+  font-family: 'Malgun Gothic', sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+.container {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.question {
+  margin: 15px 0;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+.question p {
+  margin-bottom: 8px;
+}
+.question label {
+  font-weight: normal;
+  margin-right: 20px;
+}
+#result {
+  margin-top: 30px;
+  padding: 20px;
+  background: #eef;
+  border-radius: 5px;
+  display: none;
+}
+button {
+  padding: 12px 20px;
+  margin-top: 20px;
+  background-color: #005BAC;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #003F7F;
+}
